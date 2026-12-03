@@ -2,8 +2,8 @@
   "title": "泰西名醫彙講卷六（神戶大學藏本 100345666）",
   "creator": "Chu, Chen-Yu",
   "orcid": "https://orcid.org/0009-0003-9738-6914",
-  "doi": "10.5281/zenodo.24766240",
-  "version": "0.1.0",
+  "doi": "10.5281/zenodo.24766352",
+  "version": "0.1.1",
   "historical_author": "箕作阮甫（箕作虔）纂述",
   "historical_editor": null,
   "publication_date": "2026-12-03",
@@ -29,6 +29,7 @@
       "p0009-R11",
       "p0009-R12",
       "p0009-R13",
+      "p0009-R15",
       "p0010-R04",
       "p0010-R05",
       "p0010-L08",
@@ -2438,7 +2439,7 @@
             {
               "id": "R01",
               "kind": "kana-body",
-              "text": "少ク引ケド強テ之ヲ脱解スル事ナシ余其本病ニ先",
+              "text": "少ク引ケ𪜈強テ之ヲ脱解スル事ナシ余其本病ニ先",
               "marks": [],
               "uncertainties": []
             },
@@ -2447,12 +2448,18 @@
               "kind": "kana-body",
               "text": "ダツテ耳焮衝ヲ得ルヲ聽キ又其服スル首藥ハ何〻",
               "marks": [],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "at": 17,
+                  "reading": "首",
+                  "reason": "原印字形近「首」，暫保留。"
+                }
+              ]
             },
             {
               "id": "R03",
               "kind": "kana-body",
-              "text": "ニメ之ヲ服セ使ル皆甚難キヲ意領スレド其妄想惡",
+              "text": "ニ〆之ヲ服セ使ル皆甚難キヲ意領スレ𪜈其妄想惡",
               "marks": [
                 {
                   "after": 7,
@@ -2483,7 +2490,7 @@
             {
               "id": "R05",
               "kind": "kana-body",
-              "text": "以テ忿怒暫モ止ム事ナキ等ハ傍人余ニ向テ説明セ",
+              "text": "以テ忿怒暫モ止ムヿナキ等ハ傍人余ニ向テ説明セ",
               "marks": [],
               "uncertainties": []
             },
@@ -2501,9 +2508,9 @@
               "marks": [
                 {
                   "after": 14,
-                  "kind": "reading-order",
-                  "form": "レ",
-                  "position": "lower",
+                  "kind": "source-mark",
+                  "form": "└形原標",
+                  "position": "left",
                   "certainty": "seen",
                   "ink": "black"
                 },
@@ -2557,7 +2564,7 @@
             }
           ],
           "observations": [
-            "R02「首藥」原字近首，非補作方。R03「ニメ」連讀疑。R07 原標記如小鈎，分層存圖形。",
+            "R02「首藥」原字近首，依形錄。R03「ニ〆」末字為合形，保留原字形。R07 小直角原位置另記。",
             "R05–L07 論旁人提供的病況、頭痛及多種病因可能性，保留原書推測語氣。",
             "右折口有其他紙葉疊影，所錄卷題、葉碼及藏板只據本面。"
           ]
@@ -2720,9 +2727,15 @@
             {
               "id": "L05",
               "kind": "kana-body",
-              "text": "ケバ原繫モ亦隨テ除クヲ以ナリ然ド其祕閉或ハ腦",
+              "text": "ケバ原繫モ亦隨テ除クヲ以ナリ然𪜈其祕閉或ハ腦",
               "marks": [],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "at": 3,
+                  "reading": "繫",
+                  "reason": "下部似「糸」，依輪廓暫讀。"
+                }
+              ]
             },
             {
               "id": "L06",
@@ -2738,9 +2751,9 @@
               "marks": [
                 {
                   "after": 8,
-                  "kind": "reading-order",
-                  "form": "レ",
-                  "position": "lower",
+                  "kind": "source-mark",
+                  "form": "└形原標",
+                  "position": "left",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -2766,7 +2779,7 @@
             {
               "id": "L09",
               "kind": "kana-body",
-              "text": "テ其病ヲ單純ト爲シ其本形ヲメ考索シ易カラ使ル",
+              "text": "テ其病ヲ單純ト爲シ其本形ヲ〆考索シ易カラ使ル",
               "marks": [
                 {
                   "after": 21,
@@ -2782,14 +2795,14 @@
             {
               "id": "L10",
               "kind": "kana-body",
-              "text": "ニ在リ然ド強テ拘制ノ藥ヲ服セ使ントセバ却テ其",
+              "text": "ニ在リ然𪜈強テ拘制〆藥ヲ服セ使ントセバ却テ其",
               "marks": [],
               "uncertainties": []
             }
           ],
           "observations": [
             "L01 人名「刺爾列滿」下旁訓細且有索字疑。L02–03 題注三狹列原位置分層，末列欄壓到 L03 欄頭，不作續印正文。",
-            "L05「原繫」、L09「ヲメ」暫依形錄。L07 小鈎原位置另記；兩面灰淡透背墨皆除。",
+            "L05「原繫」暫依形錄，L09、L10「〆」為可見合形。L07 小直角原位置另記；兩面灰淡透背墨皆除。",
             "左折口上下被書縫／裁緣遮，僅存片字，葉碼不補。"
           ]
         }
@@ -3188,9 +3201,14 @@
             {
               "id": "R15",
               "kind": "kana-body",
-              "text": "推知ベシ代用シテ可ナリヲ後頭ニ摩シ宵間微溫脚湯",
+              "text": "推知ベシ代用シテ可ナリ〔略錄〕宵間微溫脚湯",
               "marks": [],
-              "uncertainties": []
+              "uncertainties": [],
+              "restricted": {
+                "offset": 11,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
             },
             {
               "id": "R16",
@@ -3229,9 +3247,9 @@
               "marks": [
                 {
                   "after": 22,
-                  "kind": "reading-order",
-                  "form": "レ",
-                  "position": "lower",
+                  "kind": "source-mark",
+                  "form": "└形原標",
+                  "position": "left",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -3296,9 +3314,9 @@
               "marks": [
                 {
                   "after": 22,
-                  "kind": "reading-order",
-                  "form": "レ",
-                  "position": "lower",
+                  "kind": "source-mark",
+                  "form": "└形原標",
+                  "position": "left",
                   "certainty": "seen",
                   "ink": "black"
                 },
@@ -3347,9 +3365,9 @@
               "marks": [
                 {
                   "after": 16,
-                  "kind": "reading-order",
-                  "form": "レ",
-                  "position": "lower",
+                  "kind": "source-mark",
+                  "form": "└形原標",
+                  "position": "left",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -3494,9 +3512,9 @@
                 },
                 {
                   "after": 10,
-                  "kind": "reading-order",
-                  "form": "レ",
-                  "position": "lower",
+                  "kind": "source-mark",
+                  "form": "└形原標",
+                  "position": "left",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -3565,17 +3583,17 @@
               "marks": [
                 {
                   "after": 1,
-                  "kind": "reading-order",
-                  "form": "レ",
-                  "position": "lower",
+                  "kind": "source-mark",
+                  "form": "└形原標",
+                  "position": "left",
                   "certainty": "seen",
                   "ink": "black"
                 },
                 {
                   "after": 15,
-                  "kind": "reading-order",
-                  "form": "レ",
-                  "position": "lower",
+                  "kind": "source-mark",
+                  "form": "└形原標",
+                  "position": "left",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -3632,7 +3650,16 @@
               "id": "R01",
               "kind": "kana-body",
               "text": "ヲ以復之ヲ摩シ肯セズ頻ニ手ヲ以瘡上ヲ摩挲シ又",
-              "marks": [],
+              "marks": [
+                {
+                  "after": 3,
+                  "kind": "kana",
+                  "form": "タ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
               "uncertainties": []
             },
             {
@@ -3705,9 +3732,9 @@
               "marks": [
                 {
                   "after": 4,
-                  "kind": "reading-order",
-                  "form": "レ",
-                  "position": "lower",
+                  "kind": "source-mark",
+                  "form": "└形原標",
+                  "position": "left",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -3866,9 +3893,9 @@
               "marks": [
                 {
                   "after": 14,
-                  "kind": "reading-order",
-                  "form": "レ",
-                  "position": "lower",
+                  "kind": "source-mark",
+                  "form": "└形原標",
+                  "position": "left",
                   "certainty": "seen",
                   "ink": "black"
                 },
@@ -3898,9 +3925,9 @@
                 },
                 {
                   "after": 6,
-                  "kind": "reading-order",
-                  "form": "レ",
-                  "position": "lower",
+                  "kind": "source-mark",
+                  "form": "└形原標",
+                  "position": "left",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -3972,9 +3999,9 @@
               "marks": [
                 {
                   "after": 8,
-                  "kind": "reading-order",
-                  "form": "レ",
-                  "position": "lower",
+                  "kind": "source-mark",
+                  "form": "└形原標",
+                  "position": "left",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -4026,6 +4053,14 @@
               "text": "余ニ告訴ントスレ𪜈外人其外人ト爲ス者ハ卽其同",
               "marks": [
                 {
+                  "after": 11,
+                  "kind": "boxed-note",
+                  "form": "框起",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
                   "after": 20,
                   "kind": "kana",
                   "form": "チ",
@@ -4040,7 +4075,16 @@
               "id": "R08",
               "kind": "kana-body",
               "text": "胞タルヲ省識セズ左右ヲ離レズ是ガ爲ニ障碍セラレ",
-              "marks": [],
+              "marks": [
+                {
+                  "after": 8,
+                  "kind": "boxed-note",
+                  "form": "框止",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
               "uncertainties": []
             },
             {
@@ -4064,7 +4108,13 @@
               "kind": "kana-body",
               "text": "ル期ナク時日ヲ延捱ス渠私カニ余モ亦敵ニ通スト",
               "marks": [],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "at": 8,
+                  "reading": "捱",
+                  "reason": "字形右部近厓，原印細筆不全清。"
+                }
+              ]
             },
             {
               "id": "R11",
@@ -4097,9 +4147,9 @@
                 },
                 {
                   "after": 12,
-                  "kind": "reading-order",
-                  "form": "レ",
-                  "position": "lower",
+                  "kind": "source-mark",
+                  "form": "└形原標",
+                  "position": "left",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -4111,6 +4161,14 @@
               "kind": "kana-body",
               "text": "ルハ至周詳ナラザル可カラズ未病人ノ意趣ヲ明了",
               "marks": [
+                {
+                  "after": 13,
+                  "kind": "boxed-note",
+                  "form": "框起",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
                 {
                   "after": 14,
                   "kind": "kana",
@@ -4126,7 +4184,16 @@
               "id": "L03",
               "kind": "kana-body",
               "text": "ニスルコト能ハザル間ハ最モ此戒ヲ守ル可シ又傍人",
-              "marks": [],
+              "marks": [
+                {
+                  "after": 20,
+                  "kind": "boxed-note",
+                  "form": "框止",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
               "uncertainties": []
             },
             {
@@ -4174,9 +4241,9 @@
                 },
                 {
                   "after": 9,
-                  "kind": "reading-order",
-                  "form": "レ",
-                  "position": "lower",
+                  "kind": "source-mark",
+                  "form": "└形原標",
+                  "position": "left",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -4197,7 +4264,13 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "at": 21,
+                  "reading": "父",
+                  "reason": "該欄最末字輪廓近父，語義不據以改字。"
+                }
+              ]
             },
             {
               "id": "L09",
@@ -4206,9 +4279,9 @@
               "marks": [
                 {
                   "after": 16,
-                  "kind": "reading-order",
-                  "form": "レ",
-                  "position": "lower",
+                  "kind": "source-mark",
+                  "form": "└形原標",
+                  "position": "left",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -4331,7 +4404,13 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "at": 1,
+                  "reading": "嬰",
+                  "reason": "上部墨細且局部漫漶，依形暫錄。"
+                }
+              ]
             },
             {
               "id": "R09",
@@ -4456,9 +4535,9 @@
               "marks": [
                 {
                   "after": 1,
-                  "kind": "reading-order",
-                  "form": "レ",
-                  "position": "lower",
+                  "kind": "source-mark",
+                  "form": "└形原標",
+                  "position": "left",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -4569,31 +4648,29 @@
               "text": "失スルコトアルニ非ザレバ勉強シテ敢テ之ヲ廢スルナシ",
               "marks": [
                 {
-                  "after": 13,
-                  "kind": "kana",
-                  "form": "ミメ",
-                  "position": "left",
-                  "certainty": "seen",
-                  "ink": "black"
-                },
-                {
                   "after": 14,
                   "kind": "kana",
-                  "form": "ツト",
+                  "form": "シメツセイ",
                   "position": "left",
-                  "certainty": "seen",
+                  "certainty": "uncertain",
                   "ink": "black"
                 },
                 {
                   "after": 25,
-                  "kind": "reading-order",
-                  "form": "レ",
-                  "position": "lower",
+                  "kind": "source-mark",
+                  "form": "└形原標",
+                  "position": "left",
                   "certainty": "seen",
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "at": 12,
+                  "reading": "勉強",
+                  "reason": "左小訓薄墨，暫辨「シメツセイ」，不能定。"
+                }
+              ]
             },
             {
               "id": "R08",
@@ -4623,14 +4700,40 @@
               "id": "R09",
               "kind": "kana-body",
               "text": "離レテ茲ノ所ニ來リ一切ノ家什悉ク他人親戚ヲ悞リ認",
-              "marks": [],
+              "marks": [
+                {
+                  "after": 18,
+                  "kind": "boxed-note",
+                  "form": "框起",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
               "uncertainties": []
             },
             {
               "id": "R10",
               "kind": "kana-body",
               "text": "テ云フノ爲ニ奪ヒ去ラル生モ亦無爲ト志ヲ定メ死",
-              "marks": [],
+              "marks": [
+                {
+                  "after": 3,
+                  "kind": "boxed-note",
+                  "form": "框止",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 16,
+                  "kind": "kana",
+                  "form": "アヂキナシ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
               "uncertainties": []
             },
             {
@@ -4642,7 +4745,7 @@
             }
           ],
           "observations": [
-            "R02「諍諫」首字依左言右爭。R07「勉強」欄左有分置的小訓，細筆互近。R08 起女病人病癒後引述。R09–10「親戚ヲ悞リ認テ云フ」原文有框，緊承「他人」。R10「無爲」右側有小訓未定。"
+            "R02「諍諫」首字依左言右爭。R07「勉強」欄左有一組小訓，細筆互近。R08 起女病人病癒後引述。R09–10「親戚ヲ悞リ認テ云フ」原文有框，緊承「他人」。R10「無爲」右側小訓分層。"
           ]
         },
         {
@@ -4697,9 +4800,9 @@
               "marks": [
                 {
                   "after": 15,
-                  "kind": "reading-order",
-                  "form": "レ",
-                  "position": "lower",
+                  "kind": "source-mark",
+                  "form": "└形原標",
+                  "position": "left",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -4732,9 +4835,9 @@
               "marks": [
                 {
                   "after": 2,
-                  "kind": "reading-order",
-                  "form": "レ",
-                  "position": "lower",
+                  "kind": "source-mark",
+                  "form": "└形原標",
+                  "position": "left",
                   "certainty": "seen",
                   "ink": "black"
                 },
@@ -4911,7 +5014,7 @@
                   "after": 2,
                   "kind": "kana",
                   "form": "ク",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -4928,13 +5031,13 @@
             {
               "id": "R11",
               "kind": "running-title",
-              "text": "泰西名醫彙講卷之六",
+              "text": "泰西名醫彙講卷之六十三",
               "marks": [],
               "uncertainties": []
             }
           ],
           "observations": [
-            "R01–R08 續病中記述，醫者安排兄弟姊妹到場，病人情動落淚、仍難相信其在世，翌日向醫者訴說。R09–R10 記探視限制與約三週獨居。R07、R08 左側角筆照形收存，功能不強定。外書口版心刻題與卷次可辨，葉數墨疊待查；灰藍反像不錄。"
+            "R01–R08 續病中記述，醫者安排兄弟姊妹到場，病人情動落淚、仍難相信其在世，翌日向醫者訴說。R09–R10 記探視限制與約三週獨居。R07、R08 左側角筆照形收存，功能不強定。外書口版心刻題、卷次與「十三」可辨，藏版字處另有疊墨；灰藍反像不錄。"
           ]
         },
         {
@@ -4950,7 +5053,7 @@
                   "after": 3,
                   "kind": "kana",
                   "form": "〱",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -4966,7 +5069,7 @@
                   "after": 1,
                   "kind": "kana",
                   "form": "〱",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 },
@@ -4974,7 +5077,7 @@
                   "after": 16,
                   "kind": "kana",
                   "form": "〱",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -4990,7 +5093,7 @@
                   "after": 4,
                   "kind": "kana",
                   "form": "〱",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 },
@@ -4998,7 +5101,7 @@
                   "after": 21,
                   "kind": "kana",
                   "form": "〱",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -5014,7 +5117,7 @@
                   "after": 3,
                   "kind": "kana",
                   "form": "レ",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -5046,7 +5149,7 @@
                   "after": 7,
                   "kind": "kana",
                   "form": "チ",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 },
@@ -5054,7 +5157,7 @@
                   "after": 10,
                   "kind": "kana",
                   "form": "ニ",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 },
@@ -5062,7 +5165,7 @@
                   "after": 20,
                   "kind": "kana",
                   "form": "ニ",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -5083,7 +5186,7 @@
                   "after": 11,
                   "kind": "kana",
                   "form": "ノ",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 },
@@ -5091,7 +5194,7 @@
                   "after": 20,
                   "kind": "kana",
                   "form": "ニ",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -5112,7 +5215,7 @@
                   "after": 23,
                   "kind": "kana",
                   "form": "ラ",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -5135,7 +5238,7 @@
                   "after": 10,
                   "kind": "kana",
                   "form": "ラ",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -5185,7 +5288,7 @@
                   "after": 13,
                   "kind": "kana",
                   "form": "チ",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -5201,7 +5304,7 @@
                   "after": 8,
                   "kind": "source-stop",
                   "form": "原刻墨斜點",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 },
@@ -5209,7 +5312,7 @@
                   "after": 17,
                   "kind": "source-stop",
                   "form": "原刻墨斜點",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -5240,7 +5343,7 @@
                   "after": 10,
                   "kind": "kana",
                   "form": "〱",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -5293,7 +5396,7 @@
             }
           ],
           "observations": [
-            "R02–R10 記醫者陪病人與父親往屋旁林泉，避去讓二人對談，病人覆察親人仍在世並與父親擁抱。R04 兩處偏左短斜為所見原刻斜點；R06 瑣細左小訓、滋左踊記。右書口版心十四可辨，其下墨疊另作未讀。"
+            "R02–R10 記醫者陪病人與父親往屋旁林泉，避去讓二人對談，病人覆察親人仍在世並與父親擁抱。R04 兩處欄側短斜為所見原刻斜點；R06 瑣細左小訓、滋左踊記。右書口版心十四可辨，其下墨疊另作未讀。"
           ]
         },
         {
@@ -5309,7 +5412,7 @@
                   "after": 1,
                   "kind": "kana",
                   "form": "〱",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 },
@@ -5317,7 +5420,7 @@
                   "after": 7,
                   "kind": "kana",
                   "form": "ラ",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 },
@@ -5325,7 +5428,7 @@
                   "after": 10,
                   "kind": "kana",
                   "form": "ニ",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 },
@@ -5333,7 +5436,7 @@
                   "after": 14,
                   "kind": "kana",
                   "form": "ス",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 },
@@ -5341,7 +5444,7 @@
                   "after": 21,
                   "kind": "kana",
                   "form": "ヒ",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -5357,7 +5460,7 @@
                   "after": 19,
                   "kind": "kana",
                   "form": "ト",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 },
@@ -5365,7 +5468,7 @@
                   "after": 20,
                   "kind": "kana",
                   "form": "ラ",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -5386,7 +5489,7 @@
                   "after": 9,
                   "kind": "kana",
                   "form": "テ",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -5402,7 +5505,7 @@
                   "after": 9,
                   "kind": "kana",
                   "form": "ニ",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 },
@@ -5410,7 +5513,7 @@
                   "after": 17,
                   "kind": "kana",
                   "form": "ヒ",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -5447,7 +5550,7 @@
                   "after": 7,
                   "kind": "kana",
                   "form": "タ",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 },
@@ -5455,7 +5558,7 @@
                   "after": 10,
                   "kind": "source-stop",
                   "form": "原刻墨斜點",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -5493,7 +5596,7 @@
                   "after": 20,
                   "kind": "kana",
                   "form": "ヒ",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -5509,7 +5612,7 @@
                   "after": 6,
                   "kind": "kana",
                   "form": "チ",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -5545,7 +5648,7 @@
                   "after": 2,
                   "kind": "kana",
                   "form": "ト",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -5561,7 +5664,7 @@
                   "after": 16,
                   "kind": "source-stop",
                   "form": "原刻墨斜點",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -5584,7 +5687,7 @@
                   "after": 8,
                   "kind": "source-stop",
                   "form": "原刻墨斜點",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 },
@@ -5592,7 +5695,7 @@
                   "after": 12,
                   "kind": "source-stop",
                   "form": "原刻墨斜點",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -5608,7 +5711,7 @@
                   "after": 11,
                   "kind": "source-stop",
                   "form": "原刻墨斜點",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -5639,7 +5742,7 @@
                   "after": 20,
                   "kind": "source-stop",
                   "form": "原刻墨斜點",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -5671,7 +5774,7 @@
                   "after": 22,
                   "kind": "source-stop",
                   "form": "原刻墨斜點",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -5687,7 +5790,7 @@
                   "after": 12,
                   "kind": "source-stop",
                   "form": "原刻墨斜點",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 },
@@ -5695,7 +5798,7 @@
                   "after": 13,
                   "kind": "kana",
                   "form": "ブル",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -5716,7 +5819,7 @@
                   "after": 17,
                   "kind": "kana",
                   "form": "タ",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -5748,7 +5851,7 @@
                   "after": 10,
                   "kind": "kana",
                   "form": "ニ",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -5764,7 +5867,7 @@
                   "after": 1,
                   "kind": "source-stop",
                   "form": "原刻墨斜點",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 },
@@ -5772,7 +5875,7 @@
                   "after": 8,
                   "kind": "source-stop",
                   "form": "原刻墨斜點",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -5793,7 +5896,7 @@
                   "after": 1,
                   "kind": "kana",
                   "form": "タ",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 },
@@ -5801,7 +5904,7 @@
                   "after": 12,
                   "kind": "kana",
                   "form": "メ",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -5817,7 +5920,7 @@
                   "after": 3,
                   "kind": "kana",
                   "form": "マル",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 },
@@ -5825,7 +5928,7 @@
                   "after": 20,
                   "kind": "kana",
                   "form": "チ",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -5846,7 +5949,7 @@
                   "after": 7,
                   "kind": "kana",
                   "form": "〱",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 },
@@ -5854,7 +5957,7 @@
                   "after": 20,
                   "kind": "kana",
                   "form": "タ",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -5900,7 +6003,7 @@
                   "after": 19,
                   "kind": "kana",
                   "form": "ニ",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -5960,7 +6063,7 @@
                   "after": 6,
                   "kind": "source-stop",
                   "form": "原刻墨斜點",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 },
@@ -6080,7 +6183,7 @@
                   "after": 20,
                   "kind": "source-stop",
                   "form": "原刻墨斜點",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -6112,7 +6215,7 @@
                   "after": 20,
                   "kind": "source-stop",
                   "form": "原刻墨斜點",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -6128,7 +6231,7 @@
                   "after": 13,
                   "kind": "source-stop",
                   "form": "原刻墨斜點",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 },
@@ -6192,7 +6295,7 @@
                   "after": 3,
                   "kind": "source-stop",
                   "form": "原刻墨斜點",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -6340,7 +6443,7 @@
                   "after": 9,
                   "kind": "source-stop",
                   "form": "原刻墨斜點",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -6455,7 +6558,7 @@
                   "after": 2,
                   "kind": "source-stop",
                   "form": "原刻墨斜點",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 },
@@ -6471,7 +6574,7 @@
                   "after": 15,
                   "kind": "source-stop",
                   "form": "原刻墨斜點",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -6494,7 +6597,7 @@
                   "after": 14,
                   "kind": "source-stop",
                   "form": "原刻墨斜點",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 },
@@ -6526,7 +6629,7 @@
             {
               "id": "R10",
               "kind": "kana-body",
-              "text": "狂家ニ對スル數自狂人ヲ攘腔ス當キ者アリ今此",
+              "text": "狂家ニ對スル數自狂人ヲ裝腔ス當キ者アリ今此",
               "marks": [
                 {
                   "after": 7,
@@ -6547,7 +6650,7 @@
                 {
                   "after": 12,
                   "kind": "kana",
-                  "form": "エンゼル",
+                  "form": "マネル",
                   "position": "left",
                   "certainty": "seen",
                   "ink": "black"
@@ -6556,7 +6659,7 @@
               "uncertainties": [
                 {
                   "after": null,
-                  "reason": "攘腔兩字右部異寫，左旁小字疑エンゼル。"
+                  "reason": "裝腔第一字為省體，左側小字マネル。"
                 }
               ]
             },
@@ -6801,7 +6904,7 @@
                   "after": 4,
                   "kind": "source-stop",
                   "form": "原刻墨斜點",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 },
@@ -6817,7 +6920,7 @@
                   "after": 19,
                   "kind": "source-stop",
                   "form": "原刻墨斜點",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -6848,7 +6951,7 @@
                   "after": 5,
                   "kind": "source-stop",
                   "form": "原刻墨斜點",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -6888,7 +6991,7 @@
                   "after": 10,
                   "kind": "source-stop",
                   "form": "原刻墨斜點",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -7050,7 +7153,7 @@
                   "after": 14,
                   "kind": "source-stop",
                   "form": "原刻墨斜點",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 }
@@ -7066,7 +7169,7 @@
                   "after": 22,
                   "kind": "source-stop",
                   "form": "原刻墨斜點",
-                  "position": "left",
+                  "position": "right",
                   "certainty": "seen",
                   "ink": "black"
                 }
